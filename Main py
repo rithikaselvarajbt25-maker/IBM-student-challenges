@@ -1,0 +1,8 @@
+print("IBM Student Challenge")
+print("Python Environment Setup")
+print("VS Code is working successfully!")
+
+a = 25
+b = 15
+
+print("Addition:", a + b)
